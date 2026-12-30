@@ -1,5 +1,8 @@
 <p align="center">
-  <a href="https://www.hangarverse.com/download"><img src="https://raw.githubusercontent.com/feoren/feoren/main/assets/logos/hangar-launcher.svg" alt="Hangar Launcher logo" width="96" height="96"></a>
+  <a href="https://www.hangarverse.com/download"><picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/feoren/feoren/main/assets/family/hangar-launcher-light.webp">
+    <img src="https://raw.githubusercontent.com/feoren/feoren/main/assets/family/hangar-launcher-dark.webp" alt="Hangar Launcher: the five halls of the Hangar family, and below them the launcher with all apps, their versions and the buttons to install and update them" width="100%">
+  </picture></a>
 </p>
 
 <h1 align="center">Hangar Launcher</h1>
