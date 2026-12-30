@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.hangarverse.com/download"><img src="https://raw.githubusercontent.com/feoren/feoren/main/assets/logos/hangar-family.svg" alt="Hangar family logo" width="96" height="96"></a>
+  <a href="https://www.hangarverse.com/download"><img src="https://raw.githubusercontent.com/feoren/feoren/main/assets/logos/hangar-launcher.svg" alt="Hangar Launcher logo" width="96" height="96"></a>
 </p>
 
 <h1 align="center">Hangar Launcher</h1>
